@@ -1,4 +1,7 @@
+com\distributed\loadbalancer\services\TextService.class
 com\distributed\loadbalancer\servers\rmi\RemoteTextService.class
+com\distributed\loadbalancer\servers\rest\FileController.class
 com\distributed\loadbalancer\servers\rmi\RMIServer.class
 com\distributed\loadbalancer\servers\rmi\RemoteTextServiceImpl.class
-com\distributed\loadbalancer\services\TextService.class
+com\distributed\loadbalancer\services\FileService.class
+com\distributed\loadbalancer\servers\rest\RestServerApplication.class
