@@ -1,0 +1,134 @@
+Databases and Information
+=========================
+
+Section 1, note 1: A database stores organized information so applications can query and update it.
+Section 1, note 2: Relational databases represent data in tables connected through keys.
+Section 1, note 3: SQL is a language for defining, reading, and modifying relational data.
+Section 1, note 4: Indexes can speed up queries but require storage and maintenance during updates.
+Section 1, note 5: Transactions group operations and help preserve consistency when failures occur.
+Section 1, note 6: A database stores organized information so applications can query and update it.
+Section 1, note 7: Relational databases represent data in tables connected through keys.
+Section 1, note 8: SQL is a language for defining, reading, and modifying relational data.
+Section 1, note 9: Indexes can speed up queries but require storage and maintenance during updates.
+Section 1, note 10: Transactions group operations and help preserve consistency when failures occur.
+
+Section 2, note 11: A database stores organized information so applications can query and update it.
+Section 2, note 12: Relational databases represent data in tables connected through keys.
+Section 2, note 13: SQL is a language for defining, reading, and modifying relational data.
+Section 2, note 14: Indexes can speed up queries but require storage and maintenance during updates.
+Section 2, note 15: Transactions group operations and help preserve consistency when failures occur.
+Section 2, note 16: A database stores organized information so applications can query and update it.
+Section 2, note 17: Relational databases represent data in tables connected through keys.
+Section 2, note 18: SQL is a language for defining, reading, and modifying relational data.
+Section 2, note 19: Indexes can speed up queries but require storage and maintenance during updates.
+Section 2, note 20: Transactions group operations and help preserve consistency when failures occur.
+
+Section 3, note 21: A database stores organized information so applications can query and update it.
+Section 3, note 22: Relational databases represent data in tables connected through keys.
+Section 3, note 23: SQL is a language for defining, reading, and modifying relational data.
+Section 3, note 24: Indexes can speed up queries but require storage and maintenance during updates.
+Section 3, note 25: Transactions group operations and help preserve consistency when failures occur.
+Section 3, note 26: A database stores organized information so applications can query and update it.
+Section 3, note 27: Relational databases represent data in tables connected through keys.
+Section 3, note 28: SQL is a language for defining, reading, and modifying relational data.
+Section 3, note 29: Indexes can speed up queries but require storage and maintenance during updates.
+Section 3, note 30: Transactions group operations and help preserve consistency when failures occur.
+
+Section 4, note 31: A database stores organized information so applications can query and update it.
+Section 4, note 32: Relational databases represent data in tables connected through keys.
+Section 4, note 33: SQL is a language for defining, reading, and modifying relational data.
+Section 4, note 34: Indexes can speed up queries but require storage and maintenance during updates.
+Section 4, note 35: Transactions group operations and help preserve consistency when failures occur.
+Section 4, note 36: A database stores organized information so applications can query and update it.
+Section 4, note 37: Relational databases represent data in tables connected through keys.
+Section 4, note 38: SQL is a language for defining, reading, and modifying relational data.
+Section 4, note 39: Indexes can speed up queries but require storage and maintenance during updates.
+Section 4, note 40: Transactions group operations and help preserve consistency when failures occur.
+
+Section 5, note 41: A database stores organized information so applications can query and update it.
+Section 5, note 42: Relational databases represent data in tables connected through keys.
+Section 5, note 43: SQL is a language for defining, reading, and modifying relational data.
+Section 5, note 44: Indexes can speed up queries but require storage and maintenance during updates.
+Section 5, note 45: Transactions group operations and help preserve consistency when failures occur.
+Section 5, note 46: A database stores organized information so applications can query and update it.
+Section 5, note 47: Relational databases represent data in tables connected through keys.
+Section 5, note 48: SQL is a language for defining, reading, and modifying relational data.
+Section 5, note 49: Indexes can speed up queries but require storage and maintenance during updates.
+Section 5, note 50: Transactions group operations and help preserve consistency when failures occur.
+
+Section 6, note 51: A database stores organized information so applications can query and update it.
+Section 6, note 52: Relational databases represent data in tables connected through keys.
+Section 6, note 53: SQL is a language for defining, reading, and modifying relational data.
+Section 6, note 54: Indexes can speed up queries but require storage and maintenance during updates.
+Section 6, note 55: Transactions group operations and help preserve consistency when failures occur.
+Section 6, note 56: A database stores organized information so applications can query and update it.
+Section 6, note 57: Relational databases represent data in tables connected through keys.
+Section 6, note 58: SQL is a language for defining, reading, and modifying relational data.
+Section 6, note 59: Indexes can speed up queries but require storage and maintenance during updates.
+Section 6, note 60: Transactions group operations and help preserve consistency when failures occur.
+
+Section 7, note 61: A database stores organized information so applications can query and update it.
+Section 7, note 62: Relational databases represent data in tables connected through keys.
+Section 7, note 63: SQL is a language for defining, reading, and modifying relational data.
+Section 7, note 64: Indexes can speed up queries but require storage and maintenance during updates.
+Section 7, note 65: Transactions group operations and help preserve consistency when failures occur.
+Section 7, note 66: A database stores organized information so applications can query and update it.
+Section 7, note 67: Relational databases represent data in tables connected through keys.
+Section 7, note 68: SQL is a language for defining, reading, and modifying relational data.
+Section 7, note 69: Indexes can speed up queries but require storage and maintenance during updates.
+Section 7, note 70: Transactions group operations and help preserve consistency when failures occur.
+
+Section 8, note 71: A database stores organized information so applications can query and update it.
+Section 8, note 72: Relational databases represent data in tables connected through keys.
+Section 8, note 73: SQL is a language for defining, reading, and modifying relational data.
+Section 8, note 74: Indexes can speed up queries but require storage and maintenance during updates.
+Section 8, note 75: Transactions group operations and help preserve consistency when failures occur.
+Section 8, note 76: A database stores organized information so applications can query and update it.
+Section 8, note 77: Relational databases represent data in tables connected through keys.
+Section 8, note 78: SQL is a language for defining, reading, and modifying relational data.
+Section 8, note 79: Indexes can speed up queries but require storage and maintenance during updates.
+Section 8, note 80: Transactions group operations and help preserve consistency when failures occur.
+
+Section 9, note 81: A database stores organized information so applications can query and update it.
+Section 9, note 82: Relational databases represent data in tables connected through keys.
+Section 9, note 83: SQL is a language for defining, reading, and modifying relational data.
+Section 9, note 84: Indexes can speed up queries but require storage and maintenance during updates.
+Section 9, note 85: Transactions group operations and help preserve consistency when failures occur.
+Section 9, note 86: A database stores organized information so applications can query and update it.
+Section 9, note 87: Relational databases represent data in tables connected through keys.
+Section 9, note 88: SQL is a language for defining, reading, and modifying relational data.
+Section 9, note 89: Indexes can speed up queries but require storage and maintenance during updates.
+Section 9, note 90: Transactions group operations and help preserve consistency when failures occur.
+
+Section 10, note 91: A database stores organized information so applications can query and update it.
+Section 10, note 92: Relational databases represent data in tables connected through keys.
+Section 10, note 93: SQL is a language for defining, reading, and modifying relational data.
+Section 10, note 94: Indexes can speed up queries but require storage and maintenance during updates.
+Section 10, note 95: Transactions group operations and help preserve consistency when failures occur.
+Section 10, note 96: A database stores organized information so applications can query and update it.
+Section 10, note 97: Relational databases represent data in tables connected through keys.
+Section 10, note 98: SQL is a language for defining, reading, and modifying relational data.
+Section 10, note 99: Indexes can speed up queries but require storage and maintenance during updates.
+Section 10, note 100: Transactions group operations and help preserve consistency when failures occur.
+
+Section 11, note 101: A database stores organized information so applications can query and update it.
+Section 11, note 102: Relational databases represent data in tables connected through keys.
+Section 11, note 103: SQL is a language for defining, reading, and modifying relational data.
+Section 11, note 104: Indexes can speed up queries but require storage and maintenance during updates.
+Section 11, note 105: Transactions group operations and help preserve consistency when failures occur.
+Section 11, note 106: A database stores organized information so applications can query and update it.
+Section 11, note 107: Relational databases represent data in tables connected through keys.
+Section 11, note 108: SQL is a language for defining, reading, and modifying relational data.
+Section 11, note 109: Indexes can speed up queries but require storage and maintenance during updates.
+Section 11, note 110: Transactions group operations and help preserve consistency when failures occur.
+
+Section 12, note 111: A database stores organized information so applications can query and update it.
+Section 12, note 112: Relational databases represent data in tables connected through keys.
+Section 12, note 113: SQL is a language for defining, reading, and modifying relational data.
+Section 12, note 114: Indexes can speed up queries but require storage and maintenance during updates.
+Section 12, note 115: Transactions group operations and help preserve consistency when failures occur.
+Section 12, note 116: A database stores organized information so applications can query and update it.
+Section 12, note 117: Relational databases represent data in tables connected through keys.
+Section 12, note 118: SQL is a language for defining, reading, and modifying relational data.
+Section 12, note 119: Indexes can speed up queries but require storage and maintenance during updates.
+Section 12, note 120: Transactions group operations and help preserve consistency when failures occur.

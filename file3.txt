@@ -1,0 +1,134 @@
+Algorithms and Complexity
+=========================
+
+Section 1, note 1: An algorithm is a finite sequence of well defined steps that solves a problem.
+Section 1, note 2: Time complexity describes how running time grows as the input becomes larger.
+Section 1, note 3: Space complexity describes how much additional memory an algorithm requires.
+Section 1, note 4: Binary search repeatedly halves a sorted search range and runs in logarithmic time.
+Section 1, note 5: Sorting algorithms arrange values into an order that supports later processing.
+Section 1, note 6: An algorithm is a finite sequence of well defined steps that solves a problem.
+Section 1, note 7: Time complexity describes how running time grows as the input becomes larger.
+Section 1, note 8: Space complexity describes how much additional memory an algorithm requires.
+Section 1, note 9: Binary search repeatedly halves a sorted search range and runs in logarithmic time.
+Section 1, note 10: Sorting algorithms arrange values into an order that supports later processing.
+
+Section 2, note 11: An algorithm is a finite sequence of well defined steps that solves a problem.
+Section 2, note 12: Time complexity describes how running time grows as the input becomes larger.
+Section 2, note 13: Space complexity describes how much additional memory an algorithm requires.
+Section 2, note 14: Binary search repeatedly halves a sorted search range and runs in logarithmic time.
+Section 2, note 15: Sorting algorithms arrange values into an order that supports later processing.
+Section 2, note 16: An algorithm is a finite sequence of well defined steps that solves a problem.
+Section 2, note 17: Time complexity describes how running time grows as the input becomes larger.
+Section 2, note 18: Space complexity describes how much additional memory an algorithm requires.
+Section 2, note 19: Binary search repeatedly halves a sorted search range and runs in logarithmic time.
+Section 2, note 20: Sorting algorithms arrange values into an order that supports later processing.
+
+Section 3, note 21: An algorithm is a finite sequence of well defined steps that solves a problem.
+Section 3, note 22: Time complexity describes how running time grows as the input becomes larger.
+Section 3, note 23: Space complexity describes how much additional memory an algorithm requires.
+Section 3, note 24: Binary search repeatedly halves a sorted search range and runs in logarithmic time.
+Section 3, note 25: Sorting algorithms arrange values into an order that supports later processing.
+Section 3, note 26: An algorithm is a finite sequence of well defined steps that solves a problem.
+Section 3, note 27: Time complexity describes how running time grows as the input becomes larger.
+Section 3, note 28: Space complexity describes how much additional memory an algorithm requires.
+Section 3, note 29: Binary search repeatedly halves a sorted search range and runs in logarithmic time.
+Section 3, note 30: Sorting algorithms arrange values into an order that supports later processing.
+
+Section 4, note 31: An algorithm is a finite sequence of well defined steps that solves a problem.
+Section 4, note 32: Time complexity describes how running time grows as the input becomes larger.
+Section 4, note 33: Space complexity describes how much additional memory an algorithm requires.
+Section 4, note 34: Binary search repeatedly halves a sorted search range and runs in logarithmic time.
+Section 4, note 35: Sorting algorithms arrange values into an order that supports later processing.
+Section 4, note 36: An algorithm is a finite sequence of well defined steps that solves a problem.
+Section 4, note 37: Time complexity describes how running time grows as the input becomes larger.
+Section 4, note 38: Space complexity describes how much additional memory an algorithm requires.
+Section 4, note 39: Binary search repeatedly halves a sorted search range and runs in logarithmic time.
+Section 4, note 40: Sorting algorithms arrange values into an order that supports later processing.
+
+Section 5, note 41: An algorithm is a finite sequence of well defined steps that solves a problem.
+Section 5, note 42: Time complexity describes how running time grows as the input becomes larger.
+Section 5, note 43: Space complexity describes how much additional memory an algorithm requires.
+Section 5, note 44: Binary search repeatedly halves a sorted search range and runs in logarithmic time.
+Section 5, note 45: Sorting algorithms arrange values into an order that supports later processing.
+Section 5, note 46: An algorithm is a finite sequence of well defined steps that solves a problem.
+Section 5, note 47: Time complexity describes how running time grows as the input becomes larger.
+Section 5, note 48: Space complexity describes how much additional memory an algorithm requires.
+Section 5, note 49: Binary search repeatedly halves a sorted search range and runs in logarithmic time.
+Section 5, note 50: Sorting algorithms arrange values into an order that supports later processing.
+
+Section 6, note 51: An algorithm is a finite sequence of well defined steps that solves a problem.
+Section 6, note 52: Time complexity describes how running time grows as the input becomes larger.
+Section 6, note 53: Space complexity describes how much additional memory an algorithm requires.
+Section 6, note 54: Binary search repeatedly halves a sorted search range and runs in logarithmic time.
+Section 6, note 55: Sorting algorithms arrange values into an order that supports later processing.
+Section 6, note 56: An algorithm is a finite sequence of well defined steps that solves a problem.
+Section 6, note 57: Time complexity describes how running time grows as the input becomes larger.
+Section 6, note 58: Space complexity describes how much additional memory an algorithm requires.
+Section 6, note 59: Binary search repeatedly halves a sorted search range and runs in logarithmic time.
+Section 6, note 60: Sorting algorithms arrange values into an order that supports later processing.
+
+Section 7, note 61: An algorithm is a finite sequence of well defined steps that solves a problem.
+Section 7, note 62: Time complexity describes how running time grows as the input becomes larger.
+Section 7, note 63: Space complexity describes how much additional memory an algorithm requires.
+Section 7, note 64: Binary search repeatedly halves a sorted search range and runs in logarithmic time.
+Section 7, note 65: Sorting algorithms arrange values into an order that supports later processing.
+Section 7, note 66: An algorithm is a finite sequence of well defined steps that solves a problem.
+Section 7, note 67: Time complexity describes how running time grows as the input becomes larger.
+Section 7, note 68: Space complexity describes how much additional memory an algorithm requires.
+Section 7, note 69: Binary search repeatedly halves a sorted search range and runs in logarithmic time.
+Section 7, note 70: Sorting algorithms arrange values into an order that supports later processing.
+
+Section 8, note 71: An algorithm is a finite sequence of well defined steps that solves a problem.
+Section 8, note 72: Time complexity describes how running time grows as the input becomes larger.
+Section 8, note 73: Space complexity describes how much additional memory an algorithm requires.
+Section 8, note 74: Binary search repeatedly halves a sorted search range and runs in logarithmic time.
+Section 8, note 75: Sorting algorithms arrange values into an order that supports later processing.
+Section 8, note 76: An algorithm is a finite sequence of well defined steps that solves a problem.
+Section 8, note 77: Time complexity describes how running time grows as the input becomes larger.
+Section 8, note 78: Space complexity describes how much additional memory an algorithm requires.
+Section 8, note 79: Binary search repeatedly halves a sorted search range and runs in logarithmic time.
+Section 8, note 80: Sorting algorithms arrange values into an order that supports later processing.
+
+Section 9, note 81: An algorithm is a finite sequence of well defined steps that solves a problem.
+Section 9, note 82: Time complexity describes how running time grows as the input becomes larger.
+Section 9, note 83: Space complexity describes how much additional memory an algorithm requires.
+Section 9, note 84: Binary search repeatedly halves a sorted search range and runs in logarithmic time.
+Section 9, note 85: Sorting algorithms arrange values into an order that supports later processing.
+Section 9, note 86: An algorithm is a finite sequence of well defined steps that solves a problem.
+Section 9, note 87: Time complexity describes how running time grows as the input becomes larger.
+Section 9, note 88: Space complexity describes how much additional memory an algorithm requires.
+Section 9, note 89: Binary search repeatedly halves a sorted search range and runs in logarithmic time.
+Section 9, note 90: Sorting algorithms arrange values into an order that supports later processing.
+
+Section 10, note 91: An algorithm is a finite sequence of well defined steps that solves a problem.
+Section 10, note 92: Time complexity describes how running time grows as the input becomes larger.
+Section 10, note 93: Space complexity describes how much additional memory an algorithm requires.
+Section 10, note 94: Binary search repeatedly halves a sorted search range and runs in logarithmic time.
+Section 10, note 95: Sorting algorithms arrange values into an order that supports later processing.
+Section 10, note 96: An algorithm is a finite sequence of well defined steps that solves a problem.
+Section 10, note 97: Time complexity describes how running time grows as the input becomes larger.
+Section 10, note 98: Space complexity describes how much additional memory an algorithm requires.
+Section 10, note 99: Binary search repeatedly halves a sorted search range and runs in logarithmic time.
+Section 10, note 100: Sorting algorithms arrange values into an order that supports later processing.
+
+Section 11, note 101: An algorithm is a finite sequence of well defined steps that solves a problem.
+Section 11, note 102: Time complexity describes how running time grows as the input becomes larger.
+Section 11, note 103: Space complexity describes how much additional memory an algorithm requires.
+Section 11, note 104: Binary search repeatedly halves a sorted search range and runs in logarithmic time.
+Section 11, note 105: Sorting algorithms arrange values into an order that supports later processing.
+Section 11, note 106: An algorithm is a finite sequence of well defined steps that solves a problem.
+Section 11, note 107: Time complexity describes how running time grows as the input becomes larger.
+Section 11, note 108: Space complexity describes how much additional memory an algorithm requires.
+Section 11, note 109: Binary search repeatedly halves a sorted search range and runs in logarithmic time.
+Section 11, note 110: Sorting algorithms arrange values into an order that supports later processing.
+
+Section 12, note 111: An algorithm is a finite sequence of well defined steps that solves a problem.
+Section 12, note 112: Time complexity describes how running time grows as the input becomes larger.
+Section 12, note 113: Space complexity describes how much additional memory an algorithm requires.
+Section 12, note 114: Binary search repeatedly halves a sorted search range and runs in logarithmic time.
+Section 12, note 115: Sorting algorithms arrange values into an order that supports later processing.
+Section 12, note 116: An algorithm is a finite sequence of well defined steps that solves a problem.
+Section 12, note 117: Time complexity describes how running time grows as the input becomes larger.
+Section 12, note 118: Space complexity describes how much additional memory an algorithm requires.
+Section 12, note 119: Binary search repeatedly halves a sorted search range and runs in logarithmic time.
+Section 12, note 120: Sorting algorithms arrange values into an order that supports later processing.

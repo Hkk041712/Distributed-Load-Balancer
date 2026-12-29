@@ -1,0 +1,134 @@
+Computer Science Foundations
+============================
+
+Section 1, note 1: Computer science studies computation, information, and the design of systems that solve problems.
+Section 1, note 2: Algorithms describe precise steps for transforming input into useful output.
+Section 1, note 3: Data structures organize information so programs can store, retrieve, and modify it efficiently.
+Section 1, note 4: Programming languages provide rules and abstractions for expressing computational ideas.
+Section 1, note 5: Software engineering applies disciplined methods to building reliable and maintainable applications.
+Section 1, note 6: Computer science studies computation, information, and the design of systems that solve problems.
+Section 1, note 7: Algorithms describe precise steps for transforming input into useful output.
+Section 1, note 8: Data structures organize information so programs can store, retrieve, and modify it efficiently.
+Section 1, note 9: Programming languages provide rules and abstractions for expressing computational ideas.
+Section 1, note 10: Software engineering applies disciplined methods to building reliable and maintainable applications.
+
+Section 2, note 11: Computer science studies computation, information, and the design of systems that solve problems.
+Section 2, note 12: Algorithms describe precise steps for transforming input into useful output.
+Section 2, note 13: Data structures organize information so programs can store, retrieve, and modify it efficiently.
+Section 2, note 14: Programming languages provide rules and abstractions for expressing computational ideas.
+Section 2, note 15: Software engineering applies disciplined methods to building reliable and maintainable applications.
+Section 2, note 16: Computer science studies computation, information, and the design of systems that solve problems.
+Section 2, note 17: Algorithms describe precise steps for transforming input into useful output.
+Section 2, note 18: Data structures organize information so programs can store, retrieve, and modify it efficiently.
+Section 2, note 19: Programming languages provide rules and abstractions for expressing computational ideas.
+Section 2, note 20: Software engineering applies disciplined methods to building reliable and maintainable applications.
+
+Section 3, note 21: Computer science studies computation, information, and the design of systems that solve problems.
+Section 3, note 22: Algorithms describe precise steps for transforming input into useful output.
+Section 3, note 23: Data structures organize information so programs can store, retrieve, and modify it efficiently.
+Section 3, note 24: Programming languages provide rules and abstractions for expressing computational ideas.
+Section 3, note 25: Software engineering applies disciplined methods to building reliable and maintainable applications.
+Section 3, note 26: Computer science studies computation, information, and the design of systems that solve problems.
+Section 3, note 27: Algorithms describe precise steps for transforming input into useful output.
+Section 3, note 28: Data structures organize information so programs can store, retrieve, and modify it efficiently.
+Section 3, note 29: Programming languages provide rules and abstractions for expressing computational ideas.
+Section 3, note 30: Software engineering applies disciplined methods to building reliable and maintainable applications.
+
+Section 4, note 31: Computer science studies computation, information, and the design of systems that solve problems.
+Section 4, note 32: Algorithms describe precise steps for transforming input into useful output.
+Section 4, note 33: Data structures organize information so programs can store, retrieve, and modify it efficiently.
+Section 4, note 34: Programming languages provide rules and abstractions for expressing computational ideas.
+Section 4, note 35: Software engineering applies disciplined methods to building reliable and maintainable applications.
+Section 4, note 36: Computer science studies computation, information, and the design of systems that solve problems.
+Section 4, note 37: Algorithms describe precise steps for transforming input into useful output.
+Section 4, note 38: Data structures organize information so programs can store, retrieve, and modify it efficiently.
+Section 4, note 39: Programming languages provide rules and abstractions for expressing computational ideas.
+Section 4, note 40: Software engineering applies disciplined methods to building reliable and maintainable applications.
+
+Section 5, note 41: Computer science studies computation, information, and the design of systems that solve problems.
+Section 5, note 42: Algorithms describe precise steps for transforming input into useful output.
+Section 5, note 43: Data structures organize information so programs can store, retrieve, and modify it efficiently.
+Section 5, note 44: Programming languages provide rules and abstractions for expressing computational ideas.
+Section 5, note 45: Software engineering applies disciplined methods to building reliable and maintainable applications.
+Section 5, note 46: Computer science studies computation, information, and the design of systems that solve problems.
+Section 5, note 47: Algorithms describe precise steps for transforming input into useful output.
+Section 5, note 48: Data structures organize information so programs can store, retrieve, and modify it efficiently.
+Section 5, note 49: Programming languages provide rules and abstractions for expressing computational ideas.
+Section 5, note 50: Software engineering applies disciplined methods to building reliable and maintainable applications.
+
+Section 6, note 51: Computer science studies computation, information, and the design of systems that solve problems.
+Section 6, note 52: Algorithms describe precise steps for transforming input into useful output.
+Section 6, note 53: Data structures organize information so programs can store, retrieve, and modify it efficiently.
+Section 6, note 54: Programming languages provide rules and abstractions for expressing computational ideas.
+Section 6, note 55: Software engineering applies disciplined methods to building reliable and maintainable applications.
+Section 6, note 56: Computer science studies computation, information, and the design of systems that solve problems.
+Section 6, note 57: Algorithms describe precise steps for transforming input into useful output.
+Section 6, note 58: Data structures organize information so programs can store, retrieve, and modify it efficiently.
+Section 6, note 59: Programming languages provide rules and abstractions for expressing computational ideas.
+Section 6, note 60: Software engineering applies disciplined methods to building reliable and maintainable applications.
+
+Section 7, note 61: Computer science studies computation, information, and the design of systems that solve problems.
+Section 7, note 62: Algorithms describe precise steps for transforming input into useful output.
+Section 7, note 63: Data structures organize information so programs can store, retrieve, and modify it efficiently.
+Section 7, note 64: Programming languages provide rules and abstractions for expressing computational ideas.
+Section 7, note 65: Software engineering applies disciplined methods to building reliable and maintainable applications.
+Section 7, note 66: Computer science studies computation, information, and the design of systems that solve problems.
+Section 7, note 67: Algorithms describe precise steps for transforming input into useful output.
+Section 7, note 68: Data structures organize information so programs can store, retrieve, and modify it efficiently.
+Section 7, note 69: Programming languages provide rules and abstractions for expressing computational ideas.
+Section 7, note 70: Software engineering applies disciplined methods to building reliable and maintainable applications.
+
+Section 8, note 71: Computer science studies computation, information, and the design of systems that solve problems.
+Section 8, note 72: Algorithms describe precise steps for transforming input into useful output.
+Section 8, note 73: Data structures organize information so programs can store, retrieve, and modify it efficiently.
+Section 8, note 74: Programming languages provide rules and abstractions for expressing computational ideas.
+Section 8, note 75: Software engineering applies disciplined methods to building reliable and maintainable applications.
+Section 8, note 76: Computer science studies computation, information, and the design of systems that solve problems.
+Section 8, note 77: Algorithms describe precise steps for transforming input into useful output.
+Section 8, note 78: Data structures organize information so programs can store, retrieve, and modify it efficiently.
+Section 8, note 79: Programming languages provide rules and abstractions for expressing computational ideas.
+Section 8, note 80: Software engineering applies disciplined methods to building reliable and maintainable applications.
+
+Section 9, note 81: Computer science studies computation, information, and the design of systems that solve problems.
+Section 9, note 82: Algorithms describe precise steps for transforming input into useful output.
+Section 9, note 83: Data structures organize information so programs can store, retrieve, and modify it efficiently.
+Section 9, note 84: Programming languages provide rules and abstractions for expressing computational ideas.
+Section 9, note 85: Software engineering applies disciplined methods to building reliable and maintainable applications.
+Section 9, note 86: Computer science studies computation, information, and the design of systems that solve problems.
+Section 9, note 87: Algorithms describe precise steps for transforming input into useful output.
+Section 9, note 88: Data structures organize information so programs can store, retrieve, and modify it efficiently.
+Section 9, note 89: Programming languages provide rules and abstractions for expressing computational ideas.
+Section 9, note 90: Software engineering applies disciplined methods to building reliable and maintainable applications.
+
+Section 10, note 91: Computer science studies computation, information, and the design of systems that solve problems.
+Section 10, note 92: Algorithms describe precise steps for transforming input into useful output.
+Section 10, note 93: Data structures organize information so programs can store, retrieve, and modify it efficiently.
+Section 10, note 94: Programming languages provide rules and abstractions for expressing computational ideas.
+Section 10, note 95: Software engineering applies disciplined methods to building reliable and maintainable applications.
+Section 10, note 96: Computer science studies computation, information, and the design of systems that solve problems.
+Section 10, note 97: Algorithms describe precise steps for transforming input into useful output.
+Section 10, note 98: Data structures organize information so programs can store, retrieve, and modify it efficiently.
+Section 10, note 99: Programming languages provide rules and abstractions for expressing computational ideas.
+Section 10, note 100: Software engineering applies disciplined methods to building reliable and maintainable applications.
+
+Section 11, note 101: Computer science studies computation, information, and the design of systems that solve problems.
+Section 11, note 102: Algorithms describe precise steps for transforming input into useful output.
+Section 11, note 103: Data structures organize information so programs can store, retrieve, and modify it efficiently.
+Section 11, note 104: Programming languages provide rules and abstractions for expressing computational ideas.
+Section 11, note 105: Software engineering applies disciplined methods to building reliable and maintainable applications.
+Section 11, note 106: Computer science studies computation, information, and the design of systems that solve problems.
+Section 11, note 107: Algorithms describe precise steps for transforming input into useful output.
+Section 11, note 108: Data structures organize information so programs can store, retrieve, and modify it efficiently.
+Section 11, note 109: Programming languages provide rules and abstractions for expressing computational ideas.
+Section 11, note 110: Software engineering applies disciplined methods to building reliable and maintainable applications.
+
+Section 12, note 111: Computer science studies computation, information, and the design of systems that solve problems.
+Section 12, note 112: Algorithms describe precise steps for transforming input into useful output.
+Section 12, note 113: Data structures organize information so programs can store, retrieve, and modify it efficiently.
+Section 12, note 114: Programming languages provide rules and abstractions for expressing computational ideas.
+Section 12, note 115: Software engineering applies disciplined methods to building reliable and maintainable applications.
+Section 12, note 116: Computer science studies computation, information, and the design of systems that solve problems.
+Section 12, note 117: Algorithms describe precise steps for transforming input into useful output.
+Section 12, note 118: Data structures organize information so programs can store, retrieve, and modify it efficiently.
+Section 12, note 119: Programming languages provide rules and abstractions for expressing computational ideas.
+Section 12, note 120: Software engineering applies disciplined methods to building reliable and maintainable applications.

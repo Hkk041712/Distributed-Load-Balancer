@@ -1,0 +1,134 @@
+Distributed Systems
+===================
+
+Section 1, note 1: A distributed system consists of independent computers that coordinate through messages.
+Section 1, note 2: Nodes may fail independently, so systems must consider partial failure.
+Section 1, note 3: Replication keeps copies of data or services on multiple machines.
+Section 1, note 4: Load balancing distributes incoming work across available service instances.
+Section 1, note 5: Consensus protocols help nodes agree on values despite delays and failures.
+Section 1, note 6: A distributed system consists of independent computers that coordinate through messages.
+Section 1, note 7: Nodes may fail independently, so systems must consider partial failure.
+Section 1, note 8: Replication keeps copies of data or services on multiple machines.
+Section 1, note 9: Load balancing distributes incoming work across available service instances.
+Section 1, note 10: Consensus protocols help nodes agree on values despite delays and failures.
+
+Section 2, note 11: A distributed system consists of independent computers that coordinate through messages.
+Section 2, note 12: Nodes may fail independently, so systems must consider partial failure.
+Section 2, note 13: Replication keeps copies of data or services on multiple machines.
+Section 2, note 14: Load balancing distributes incoming work across available service instances.
+Section 2, note 15: Consensus protocols help nodes agree on values despite delays and failures.
+Section 2, note 16: A distributed system consists of independent computers that coordinate through messages.
+Section 2, note 17: Nodes may fail independently, so systems must consider partial failure.
+Section 2, note 18: Replication keeps copies of data or services on multiple machines.
+Section 2, note 19: Load balancing distributes incoming work across available service instances.
+Section 2, note 20: Consensus protocols help nodes agree on values despite delays and failures.
+
+Section 3, note 21: A distributed system consists of independent computers that coordinate through messages.
+Section 3, note 22: Nodes may fail independently, so systems must consider partial failure.
+Section 3, note 23: Replication keeps copies of data or services on multiple machines.
+Section 3, note 24: Load balancing distributes incoming work across available service instances.
+Section 3, note 25: Consensus protocols help nodes agree on values despite delays and failures.
+Section 3, note 26: A distributed system consists of independent computers that coordinate through messages.
+Section 3, note 27: Nodes may fail independently, so systems must consider partial failure.
+Section 3, note 28: Replication keeps copies of data or services on multiple machines.
+Section 3, note 29: Load balancing distributes incoming work across available service instances.
+Section 3, note 30: Consensus protocols help nodes agree on values despite delays and failures.
+
+Section 4, note 31: A distributed system consists of independent computers that coordinate through messages.
+Section 4, note 32: Nodes may fail independently, so systems must consider partial failure.
+Section 4, note 33: Replication keeps copies of data or services on multiple machines.
+Section 4, note 34: Load balancing distributes incoming work across available service instances.
+Section 4, note 35: Consensus protocols help nodes agree on values despite delays and failures.
+Section 4, note 36: A distributed system consists of independent computers that coordinate through messages.
+Section 4, note 37: Nodes may fail independently, so systems must consider partial failure.
+Section 4, note 38: Replication keeps copies of data or services on multiple machines.
+Section 4, note 39: Load balancing distributes incoming work across available service instances.
+Section 4, note 40: Consensus protocols help nodes agree on values despite delays and failures.
+
+Section 5, note 41: A distributed system consists of independent computers that coordinate through messages.
+Section 5, note 42: Nodes may fail independently, so systems must consider partial failure.
+Section 5, note 43: Replication keeps copies of data or services on multiple machines.
+Section 5, note 44: Load balancing distributes incoming work across available service instances.
+Section 5, note 45: Consensus protocols help nodes agree on values despite delays and failures.
+Section 5, note 46: A distributed system consists of independent computers that coordinate through messages.
+Section 5, note 47: Nodes may fail independently, so systems must consider partial failure.
+Section 5, note 48: Replication keeps copies of data or services on multiple machines.
+Section 5, note 49: Load balancing distributes incoming work across available service instances.
+Section 5, note 50: Consensus protocols help nodes agree on values despite delays and failures.
+
+Section 6, note 51: A distributed system consists of independent computers that coordinate through messages.
+Section 6, note 52: Nodes may fail independently, so systems must consider partial failure.
+Section 6, note 53: Replication keeps copies of data or services on multiple machines.
+Section 6, note 54: Load balancing distributes incoming work across available service instances.
+Section 6, note 55: Consensus protocols help nodes agree on values despite delays and failures.
+Section 6, note 56: A distributed system consists of independent computers that coordinate through messages.
+Section 6, note 57: Nodes may fail independently, so systems must consider partial failure.
+Section 6, note 58: Replication keeps copies of data or services on multiple machines.
+Section 6, note 59: Load balancing distributes incoming work across available service instances.
+Section 6, note 60: Consensus protocols help nodes agree on values despite delays and failures.
+
+Section 7, note 61: A distributed system consists of independent computers that coordinate through messages.
+Section 7, note 62: Nodes may fail independently, so systems must consider partial failure.
+Section 7, note 63: Replication keeps copies of data or services on multiple machines.
+Section 7, note 64: Load balancing distributes incoming work across available service instances.
+Section 7, note 65: Consensus protocols help nodes agree on values despite delays and failures.
+Section 7, note 66: A distributed system consists of independent computers that coordinate through messages.
+Section 7, note 67: Nodes may fail independently, so systems must consider partial failure.
+Section 7, note 68: Replication keeps copies of data or services on multiple machines.
+Section 7, note 69: Load balancing distributes incoming work across available service instances.
+Section 7, note 70: Consensus protocols help nodes agree on values despite delays and failures.
+
+Section 8, note 71: A distributed system consists of independent computers that coordinate through messages.
+Section 8, note 72: Nodes may fail independently, so systems must consider partial failure.
+Section 8, note 73: Replication keeps copies of data or services on multiple machines.
+Section 8, note 74: Load balancing distributes incoming work across available service instances.
+Section 8, note 75: Consensus protocols help nodes agree on values despite delays and failures.
+Section 8, note 76: A distributed system consists of independent computers that coordinate through messages.
+Section 8, note 77: Nodes may fail independently, so systems must consider partial failure.
+Section 8, note 78: Replication keeps copies of data or services on multiple machines.
+Section 8, note 79: Load balancing distributes incoming work across available service instances.
+Section 8, note 80: Consensus protocols help nodes agree on values despite delays and failures.
+
+Section 9, note 81: A distributed system consists of independent computers that coordinate through messages.
+Section 9, note 82: Nodes may fail independently, so systems must consider partial failure.
+Section 9, note 83: Replication keeps copies of data or services on multiple machines.
+Section 9, note 84: Load balancing distributes incoming work across available service instances.
+Section 9, note 85: Consensus protocols help nodes agree on values despite delays and failures.
+Section 9, note 86: A distributed system consists of independent computers that coordinate through messages.
+Section 9, note 87: Nodes may fail independently, so systems must consider partial failure.
+Section 9, note 88: Replication keeps copies of data or services on multiple machines.
+Section 9, note 89: Load balancing distributes incoming work across available service instances.
+Section 9, note 90: Consensus protocols help nodes agree on values despite delays and failures.
+
+Section 10, note 91: A distributed system consists of independent computers that coordinate through messages.
+Section 10, note 92: Nodes may fail independently, so systems must consider partial failure.
+Section 10, note 93: Replication keeps copies of data or services on multiple machines.
+Section 10, note 94: Load balancing distributes incoming work across available service instances.
+Section 10, note 95: Consensus protocols help nodes agree on values despite delays and failures.
+Section 10, note 96: A distributed system consists of independent computers that coordinate through messages.
+Section 10, note 97: Nodes may fail independently, so systems must consider partial failure.
+Section 10, note 98: Replication keeps copies of data or services on multiple machines.
+Section 10, note 99: Load balancing distributes incoming work across available service instances.
+Section 10, note 100: Consensus protocols help nodes agree on values despite delays and failures.
+
+Section 11, note 101: A distributed system consists of independent computers that coordinate through messages.
+Section 11, note 102: Nodes may fail independently, so systems must consider partial failure.
+Section 11, note 103: Replication keeps copies of data or services on multiple machines.
+Section 11, note 104: Load balancing distributes incoming work across available service instances.
+Section 11, note 105: Consensus protocols help nodes agree on values despite delays and failures.
+Section 11, note 106: A distributed system consists of independent computers that coordinate through messages.
+Section 11, note 107: Nodes may fail independently, so systems must consider partial failure.
+Section 11, note 108: Replication keeps copies of data or services on multiple machines.
+Section 11, note 109: Load balancing distributes incoming work across available service instances.
+Section 11, note 110: Consensus protocols help nodes agree on values despite delays and failures.
+
+Section 12, note 111: A distributed system consists of independent computers that coordinate through messages.
+Section 12, note 112: Nodes may fail independently, so systems must consider partial failure.
+Section 12, note 113: Replication keeps copies of data or services on multiple machines.
+Section 12, note 114: Load balancing distributes incoming work across available service instances.
+Section 12, note 115: Consensus protocols help nodes agree on values despite delays and failures.
+Section 12, note 116: A distributed system consists of independent computers that coordinate through messages.
+Section 12, note 117: Nodes may fail independently, so systems must consider partial failure.
+Section 12, note 118: Replication keeps copies of data or services on multiple machines.
+Section 12, note 119: Load balancing distributes incoming work across available service instances.
+Section 12, note 120: Consensus protocols help nodes agree on values despite delays and failures.

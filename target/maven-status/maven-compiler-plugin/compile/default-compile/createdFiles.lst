@@ -1,3 +1,5 @@
+com\distributed\loadbalancer\client\FileClient.class
+com\distributed\loadbalancer\client\TextClient.class
 com\distributed\loadbalancer\services\TextService.class
 com\distributed\loadbalancer\servers\rmi\RemoteTextService.class
 com\distributed\loadbalancer\servers\rest\FileController.class
